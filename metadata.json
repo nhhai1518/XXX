@@ -1,0 +1,8 @@
+{
+  "name": "Remix: XXXX",
+  "description": "Ứng dụng nhập liệu thông tin giáo viên cho các trường THCS và THPT thông qua Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
